@@ -1,0 +1,209 @@
+{
+ "tag": "qwen",
+ "eps": 0.1,
+ "alpha": 0.05,
+ "nmin": 29,
+ "results": {
+  "repobench-p": {
+   "k": 2,
+   "paper": {
+    "k": 2,
+    "risk": "pass",
+    "gain": "pass",
+    "cons": "30/30"
+   },
+   "stop_reason": "risk_fail: 首个失配，永久淘汰",
+   "stop_at": 4,
+   "audits": 5,
+   "mismatches": 1,
+   "nmin": 29,
+   "trajectory": [
+    {
+     "req": 0,
+     "mismatch": false,
+     "audits": 1,
+     "log_e": 0.10536051565782631
+    },
+    {
+     "req": 1,
+     "mismatch": false,
+     "audits": 2,
+     "log_e": 0.21072103131565262
+    },
+    {
+     "req": 2,
+     "mismatch": false,
+     "audits": 3,
+     "log_e": 0.3160815469734789
+    },
+    {
+     "req": 3,
+     "mismatch": false,
+     "audits": 4,
+     "log_e": 0.42144206263130524
+    },
+    {
+     "req": 4,
+     "mismatch": true,
+     "audits": 5,
+     "log_e": null
+    }
+   ],
+   "gain": null,
+   "protocol_state": "abandon",
+   "protocol_reason": "An observed mismatch permanently disqualifies this cell in this epoch."
+  },
+  "narrativeqa": {
+   "k": 2,
+   "paper": {
+    "k": 2,
+    "risk": "pass",
+    "gain": "fail",
+    "cons": "20/20"
+   },
+   "stop_reason": "risk_fail: 首个失配，永久淘汰",
+   "stop_at": 13,
+   "audits": 14,
+   "mismatches": 1,
+   "nmin": 29,
+   "trajectory": [
+    {
+     "req": 0,
+     "mismatch": false,
+     "audits": 1,
+     "log_e": 0.10536051565782631
+    },
+    {
+     "req": 1,
+     "mismatch": false,
+     "audits": 2,
+     "log_e": 0.21072103131565262
+    },
+    {
+     "req": 2,
+     "mismatch": false,
+     "audits": 3,
+     "log_e": 0.3160815469734789
+    },
+    {
+     "req": 3,
+     "mismatch": false,
+     "audits": 4,
+     "log_e": 0.42144206263130524
+    },
+    {
+     "req": 4,
+     "mismatch": false,
+     "audits": 5,
+     "log_e": 0.5268025782891316
+    },
+    {
+     "req": 5,
+     "mismatch": false,
+     "audits": 6,
+     "log_e": 0.6321630939469578
+    },
+    {
+     "req": 6,
+     "mismatch": false,
+     "audits": 7,
+     "log_e": 0.7375236096047841
+    },
+    {
+     "req": 7,
+     "mismatch": false,
+     "audits": 8,
+     "log_e": 0.8428841252626105
+    },
+    {
+     "req": 8,
+     "mismatch": false,
+     "audits": 9,
+     "log_e": 0.9482446409204368
+    },
+    {
+     "req": 9,
+     "mismatch": false,
+     "audits": 10,
+     "log_e": 1.0536051565782631
+    },
+    {
+     "req": 10,
+     "mismatch": false,
+     "audits": 11,
+     "log_e": 1.1589656722360895
+    },
+    {
+     "req": 11,
+     "mismatch": false,
+     "audits": 12,
+     "log_e": 1.2643261878939156
+    },
+    {
+     "req": 12,
+     "mismatch": false,
+     "audits": 13,
+     "log_e": 1.369686703551742
+    },
+    {
+     "req": 13,
+     "mismatch": true,
+     "audits": 14,
+     "log_e": null
+    }
+   ],
+   "gain": null,
+   "protocol_state": "abandon",
+   "protocol_reason": "An observed mismatch permanently disqualifies this cell in this epoch."
+  },
+  "gov_report": {
+   "k": 4,
+   "paper": {
+    "k": 4,
+    "risk": "fail",
+    "gain": null,
+    "cons": "18/20"
+   },
+   "stop_reason": "risk_fail: 首个失配，永久淘汰",
+   "stop_at": 4,
+   "audits": 5,
+   "mismatches": 1,
+   "nmin": 29,
+   "trajectory": [
+    {
+     "req": 0,
+     "mismatch": false,
+     "audits": 1,
+     "log_e": 0.10536051565782631
+    },
+    {
+     "req": 1,
+     "mismatch": false,
+     "audits": 2,
+     "log_e": 0.21072103131565262
+    },
+    {
+     "req": 2,
+     "mismatch": false,
+     "audits": 3,
+     "log_e": 0.3160815469734789
+    },
+    {
+     "req": 3,
+     "mismatch": false,
+     "audits": 4,
+     "log_e": 0.42144206263130524
+    },
+    {
+     "req": 4,
+     "mismatch": true,
+     "audits": 5,
+     "log_e": null
+    }
+   ],
+   "gain": null,
+   "protocol_state": "abandon",
+   "protocol_reason": "An observed mismatch permanently disqualifies this cell in this epoch."
+  }
+ }
+}

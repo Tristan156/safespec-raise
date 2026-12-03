@@ -1,0 +1,107 @@
+{
+ "eps": 0.1,
+ "alpha": 0.05,
+ "nmin": 29,
+ "results": {
+  "repobench-p": {
+   "k": 2,
+   "paper": "\u51c6\u5165",
+   "stop": "risk_fail",
+   "stop_at": 4,
+   "audits": 5,
+   "mismatches": 1,
+   "elapsed_s": 45.3,
+   "deltas": 47.77
+  },
+  "lcc": {
+   "k": 4,
+   "paper": "\u51c6\u5165",
+   "stop": "risk_pass",
+   "stop_at": 28,
+   "audits": 29,
+   "mismatches": 0,
+   "elapsed_s": 203.3,
+   "deltas": 27.75
+  },
+  "multi_news": {
+   "k": 2,
+   "paper": "\u51c6\u5165",
+   "stop": "risk_fail",
+   "stop_at": 0,
+   "audits": 1,
+   "mismatches": 1,
+   "elapsed_s": 7.7,
+   "deltas": 58.79
+  },
+  "qmsum": {
+   "k": 2,
+   "paper": "\u51c6\u5165",
+   "stop": "risk_fail",
+   "stop_at": 14,
+   "audits": 15,
+   "mismatches": 1,
+   "elapsed_s": 172.3,
+   "deltas": 25.45
+  },
+  "samsum-long": {
+   "k": 4,
+   "paper": "\u51c6\u5165",
+   "stop": "risk_fail",
+   "stop_at": 0,
+   "audits": 1,
+   "mismatches": 1,
+   "elapsed_s": 11.7,
+   "deltas": 26.48
+  },
+  "multifieldqa": {
+   "k": 2,
+   "paper": "\u62d2\u7edd:\u6027\u80fd\u9000\u5316",
+   "stop": "risk_fail",
+   "stop_at": 2,
+   "audits": 3,
+   "mismatches": 1,
+   "elapsed_s": 31.5,
+   "deltas": 25.66
+  },
+  "hotpotqa-long": {
+   "k": 2,
+   "paper": "\u62d2\u7edd:\u6027\u80fd\u9000\u5316",
+   "stop": "risk_fail",
+   "stop_at": 4,
+   "audits": 5,
+   "mismatches": 1,
+   "elapsed_s": 60.1,
+   "deltas": 29.15
+  },
+  "gov_report": {
+   "k": 4,
+   "paper": "\u62d2\u7edd:\u4e00\u81f4\u6027\u53d7\u9650",
+   "stop": "risk_fail",
+   "stop_at": 4,
+   "audits": 5,
+   "mismatches": 1,
+   "elapsed_s": 64.6,
+   "deltas": 7.34
+  },
+  "qasper": {
+   "k": 2,
+   "paper": "\u62d2\u7edd:\u4e00\u81f4\u6027\u53d7\u9650",
+   "stop": "risk_fail",
+   "stop_at": 4,
+   "audits": 5,
+   "mismatches": 1,
+   "elapsed_s": 59.0,
+   "deltas": 40.62
+  },
+  "narrativeqa": {
+   "k": 2,
+   "paper": "\u62d2\u7edd:\u6536\u76ca\u8de8\u96f6",
+   "stop": "risk_fail",
+   "stop_at": 13,
+   "audits": 14,
+   "mismatches": 1,
+   "elapsed_s": 227.6,
+   "deltas": 35.15
+  }
+ }
+}
