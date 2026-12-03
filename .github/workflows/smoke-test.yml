@@ -16,6 +16,12 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Check online admission research components (CPU, no dependencies)
+        run: python -B -m unittest discover -s research/online_admission/tests -v
+
+      - name: Check isolated multi-model records and pairing (CPU, no dependencies)
+        run: python -B -m unittest discover -s experiments/checks -v
+
       - name: Install CPU-only PyTorch
         run: pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
 

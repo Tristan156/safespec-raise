@@ -1,0 +1,458 @@
+{
+  "canvas": [
+    1460,
+    980
+  ],
+  "nodes": [
+    {
+      "id": "request",
+      "x": 60,
+      "y": 175,
+      "w": 350,
+      "h": 165,
+      "lines": [
+        "请求与部署标识",
+        "请求剖面与长度区间",
+        "模型 · 精度 · 执行路径",
+        "剩余服务量 H"
+      ],
+      "fill": "#EEF2F6",
+      "stroke": "#6F8192"
+    },
+    {
+      "id": "evidence",
+      "x": 60,
+      "y": 465,
+      "w": 350,
+      "h": 150,
+      "lines": [
+        "证据状态",
+        "各动作审计／失配计数",
+        "配对时延与收益估计",
+        "(profile, k, epoch)"
+      ],
+      "fill": "#EEF2F6",
+      "stroke": "#6F8192"
+    },
+    {
+      "id": "audit_priority",
+      "x": 510,
+      "y": 250,
+      "w": 390,
+      "h": 140,
+      "lines": [
+        "主动核验选择",
+        "通过机会 × 剩余收益",
+        "核验成本与回本价值"
+      ],
+      "fill": "#EDF4FC",
+      "stroke": "#355F88"
+    },
+    {
+      "id": "dual_gate",
+      "x": 510,
+      "y": 465,
+      "w": 390,
+      "h": 140,
+      "lines": [
+        "独立双门控",
+        "一致性门控 ∩ 收益下界",
+        "选择可服务动作"
+      ],
+      "fill": "#EDF4FC",
+      "stroke": "#355F88"
+    },
+    {
+      "id": "shadow_audit",
+      "x": 1020,
+      "y": 175,
+      "w": 360,
+      "h": 150,
+      "lines": [
+        "影子配对核验",
+        "执行 AR 与候选动作",
+        "返回 AR 结果"
+      ],
+      "fill": "#FFF4E7",
+      "stroke": "#B17C3C"
+    },
+    {
+      "id": "ar_service",
+      "x": 1020,
+      "y": 375,
+      "w": 360,
+      "h": 120,
+      "lines": [
+        "AR 服务",
+        "无可部署动作",
+        "直接返回 AR 结果"
+      ],
+      "fill": "#F0F2F4",
+      "stroke": "#7A8791"
+    },
+    {
+      "id": "spec_service",
+      "x": 1020,
+      "y": 590,
+      "w": 360,
+      "h": 145,
+      "lines": [
+        "推测服务",
+        "风险与收益门控均通过",
+        "RAISE 执行"
+      ],
+      "fill": "#EAF5F1",
+      "stroke": "#39816D"
+    },
+    {
+      "id": "ledger",
+      "x": 490,
+      "y": 790,
+      "w": 890,
+      "h": 110,
+      "lines": [
+        "完整成本账本",
+        "服务耗时 + 核验额外耗时 + 回退／切换开销"
+      ],
+      "fill": "#EEF2F6",
+      "stroke": "#6F8192"
+    },
+    {
+      "id": "lifecycle",
+      "x": 60,
+      "y": 680,
+      "w": 350,
+      "h": 220,
+      "lines": [
+        "证据生命周期",
+        "版本变化：重建证据",
+        "首次失配：本 epoch 淘汰",
+        "风险与收益独立判定"
+      ],
+      "fill": "#FAFBFC",
+      "stroke": "#9AA6B1"
+    }
+  ],
+  "labels": [
+    {
+      "id": "title",
+      "x": 60,
+      "y": 25,
+      "w": 1110,
+      "h": 55,
+      "text": "核验成本感知的在线推测调度框架",
+      "size": 32,
+      "align": "left",
+      "bold": true
+    },
+    {
+      "id": "draft_note",
+      "x": 1190,
+      "y": 40,
+      "w": 220,
+      "h": 30,
+      "text": "拟实现框架",
+      "size": 20,
+      "align": "right",
+      "color": "#778797"
+    },
+    {
+      "id": "state_header",
+      "x": 60,
+      "y": 130,
+      "w": 350,
+      "h": 35,
+      "text": "状态与证据",
+      "size": 26,
+      "align": "left",
+      "bold": true
+    },
+    {
+      "id": "actions_header",
+      "x": 1020,
+      "y": 130,
+      "w": 360,
+      "h": 35,
+      "text": "执行动作",
+      "size": 26,
+      "align": "left",
+      "bold": true
+    },
+    {
+      "id": "controller_header",
+      "x": 510,
+      "y": 190,
+      "w": 390,
+      "h": 40,
+      "text": "在线决策控制器",
+      "size": 26,
+      "bold": true
+    },
+    {
+      "id": "fixed_cell",
+      "x": 245,
+      "y": 380,
+      "w": 160,
+      "h": 35,
+      "text": "固定部署单元",
+      "size": 20,
+      "align": "left",
+      "color": "#778797"
+    },
+    {
+      "id": "audit_feedback_label",
+      "x": 605,
+      "y": 94,
+      "w": 200,
+      "h": 32,
+      "text": "审计结果回写",
+      "size": 20,
+      "fill": "white",
+      "color": "#337F76"
+    },
+    {
+      "id": "legend",
+      "x": 490,
+      "y": 930,
+      "w": 890,
+      "h": 30,
+      "text": "实线：决策与执行      虚线：证据更新",
+      "size": 20,
+      "color": "#778797"
+    }
+  ],
+  "edges": [
+    {
+      "id": "request_to_evidence",
+      "pts": [
+        [
+          235,
+          341
+        ],
+        [
+          235,
+          464
+        ]
+      ],
+      "arrow": true,
+      "color": "#355F88"
+    },
+    {
+      "id": "evidence_to_controller",
+      "pts": [
+        [
+          411,
+          540
+        ],
+        [
+          489,
+          540
+        ]
+      ],
+      "arrow": true,
+      "color": "#355F88"
+    },
+    {
+      "id": "controller_out",
+      "pts": [
+        [
+          921,
+          440
+        ],
+        [
+          960,
+          440
+        ]
+      ],
+      "arrow": false,
+      "color": "#355F88"
+    },
+    {
+      "id": "decision_bus",
+      "pts": [
+        [
+          960,
+          250
+        ],
+        [
+          960,
+          662.5
+        ]
+      ],
+      "arrow": false,
+      "color": "#355F88"
+    },
+    {
+      "id": "decision_audit",
+      "pts": [
+        [
+          960,
+          250
+        ],
+        [
+          1019,
+          250
+        ]
+      ],
+      "arrow": true,
+      "color": "#355F88"
+    },
+    {
+      "id": "decision_ar",
+      "pts": [
+        [
+          960,
+          435
+        ],
+        [
+          1019,
+          435
+        ]
+      ],
+      "arrow": true,
+      "color": "#355F88"
+    },
+    {
+      "id": "decision_spec",
+      "pts": [
+        [
+          960,
+          662.5
+        ],
+        [
+          1019,
+          662.5
+        ]
+      ],
+      "arrow": true,
+      "color": "#355F88"
+    },
+    {
+      "id": "audit_to_ledger_bus",
+      "pts": [
+        [
+          1381,
+          250
+        ],
+        [
+          1420,
+          250
+        ]
+      ],
+      "arrow": false,
+      "color": "#778797"
+    },
+    {
+      "id": "ar_to_ledger_bus",
+      "pts": [
+        [
+          1381,
+          435
+        ],
+        [
+          1420,
+          435
+        ]
+      ],
+      "arrow": false,
+      "color": "#778797"
+    },
+    {
+      "id": "spec_to_ledger_bus",
+      "pts": [
+        [
+          1381,
+          662.5
+        ],
+        [
+          1420,
+          662.5
+        ]
+      ],
+      "arrow": false,
+      "color": "#778797"
+    },
+    {
+      "id": "cost_bus",
+      "pts": [
+        [
+          1420,
+          250
+        ],
+        [
+          1420,
+          845
+        ]
+      ],
+      "arrow": false,
+      "color": "#778797"
+    },
+    {
+      "id": "cost_to_ledger",
+      "pts": [
+        [
+          1420,
+          845
+        ],
+        [
+          1381,
+          845
+        ]
+      ],
+      "arrow": true,
+      "color": "#778797"
+    },
+    {
+      "id": "audit_feedback",
+      "pts": [
+        [
+          1200,
+          174
+        ],
+        [
+          1200,
+          110
+        ],
+        [
+          30,
+          110
+        ],
+        [
+          30,
+          540
+        ],
+        [
+          59,
+          540
+        ]
+      ],
+      "arrow": true,
+      "color": "#337F76",
+      "dashed": true
+    },
+    {
+      "id": "cost_feedback",
+      "pts": [
+        [
+          489,
+          845
+        ],
+        [
+          450,
+          845
+        ],
+        [
+          450,
+          590
+        ],
+        [
+          411,
+          590
+        ]
+      ],
+      "arrow": true,
+      "color": "#337F76",
+      "dashed": true
+    }
+  ]
+}

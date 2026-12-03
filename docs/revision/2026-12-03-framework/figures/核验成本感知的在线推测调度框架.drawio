@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Codex" version="24.7.17" pages="1">
+  <diagram id="audit_aware_speculation" name="在线推测调度框架">
+    <mxGraphModel dx="1460" dy="980" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1460" pageHeight="980" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="controller_group" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#355F88;strokeWidth=1.5;dashed=1;dashPattern=5 4;fontSize=24;fontFamily=Microsoft YaHei;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="490" y="175" width="430" height="540" />
+        </mxCell>
+        <mxCell id="request" value="&lt;b&gt;请求与部署标识&lt;/b&gt;&lt;br&gt;请求剖面与长度区间&lt;br&gt;模型 · 精度 · 执行路径&lt;br&gt;剩余服务量 H" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#6F8192;strokeWidth=1.5;fontSize=24;fontColor=#203346;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="175" width="350" height="165" />
+        </mxCell>
+        <mxCell id="evidence" value="&lt;b&gt;证据状态&lt;/b&gt;&lt;br&gt;各动作审计／失配计数&lt;br&gt;配对时延与收益估计&lt;br&gt;(profile, k, epoch)" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#6F8192;strokeWidth=1.5;fontSize=24;fontColor=#203346;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="465" width="350" height="150" />
+        </mxCell>
+        <mxCell id="audit_priority" value="&lt;b&gt;主动核验选择&lt;/b&gt;&lt;br&gt;通过机会 × 剩余收益&lt;br&gt;核验成本与回本价值" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#EDF4FC;strokeColor=#355F88;strokeWidth=1.5;fontSize=24;fontColor=#203346;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="510" y="250" width="390" height="140" />
+        </mxCell>
+        <mxCell id="dual_gate" value="&lt;b&gt;独立双门控&lt;/b&gt;&lt;br&gt;一致性门控 ∩ 收益下界&lt;br&gt;选择可服务动作" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#EDF4FC;strokeColor=#355F88;strokeWidth=1.5;fontSize=24;fontColor=#203346;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="510" y="465" width="390" height="140" />
+        </mxCell>
+        <mxCell id="shadow_audit" value="&lt;b&gt;影子配对核验&lt;/b&gt;&lt;br&gt;执行 AR 与候选动作&lt;br&gt;返回 AR 结果" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFF4E7;strokeColor=#B17C3C;strokeWidth=1.5;fontSize=24;fontColor=#203346;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1020" y="175" width="360" height="150" />
+        </mxCell>
+        <mxCell id="ar_service" value="&lt;b&gt;AR 服务&lt;/b&gt;&lt;br&gt;无可部署动作&lt;br&gt;直接返回 AR 结果" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#F0F2F4;strokeColor=#7A8791;strokeWidth=1.5;fontSize=24;fontColor=#203346;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1020" y="375" width="360" height="120" />
+        </mxCell>
+        <mxCell id="spec_service" value="&lt;b&gt;推测服务&lt;/b&gt;&lt;br&gt;风险与收益门控均通过&lt;br&gt;RAISE 执行" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#EAF5F1;strokeColor=#39816D;strokeWidth=1.5;fontSize=24;fontColor=#203346;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1020" y="590" width="360" height="145" />
+        </mxCell>
+        <mxCell id="ledger" value="&lt;b&gt;完整成本账本&lt;/b&gt;&lt;br&gt;服务耗时 + 核验额外耗时 + 回退／切换开销" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#6F8192;strokeWidth=1.5;fontSize=24;fontColor=#203346;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="490" y="790" width="890" height="110" />
+        </mxCell>
+        <mxCell id="lifecycle" value="&lt;b&gt;证据生命周期&lt;/b&gt;&lt;br&gt;版本变化：重建证据&lt;br&gt;首次失配：本 epoch 淘汰&lt;br&gt;风险与收益独立判定" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FAFBFC;strokeColor=#9AA6B1;strokeWidth=1.5;fontSize=24;fontColor=#203346;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="680" width="350" height="220" />
+        </mxCell>
+        <mxCell id="request_to_evidence" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#355F88;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="235" y="341" />
+            <mxPoint as="targetPoint" x="235" y="464" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="evidence_to_controller" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#355F88;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="411" y="540" />
+            <mxPoint as="targetPoint" x="489" y="540" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="controller_out" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#355F88;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;endSize=7;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="921" y="440" />
+            <mxPoint as="targetPoint" x="960" y="440" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="decision_bus" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#355F88;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;endSize=7;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="960" y="250" />
+            <mxPoint as="targetPoint" x="960" y="662.5" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="decision_audit" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#355F88;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="960" y="250" />
+            <mxPoint as="targetPoint" x="1019" y="250" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="decision_ar" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#355F88;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="960" y="435" />
+            <mxPoint as="targetPoint" x="1019" y="435" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="decision_spec" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#355F88;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="960" y="662.5" />
+            <mxPoint as="targetPoint" x="1019" y="662.5" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="audit_to_ledger_bus" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#778797;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;endSize=7;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1381" y="250" />
+            <mxPoint as="targetPoint" x="1420" y="250" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ar_to_ledger_bus" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#778797;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;endSize=7;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1381" y="435" />
+            <mxPoint as="targetPoint" x="1420" y="435" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="spec_to_ledger_bus" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#778797;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;endSize=7;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1381" y="662.5" />
+            <mxPoint as="targetPoint" x="1420" y="662.5" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cost_bus" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#778797;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;endSize=7;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1420" y="250" />
+            <mxPoint as="targetPoint" x="1420" y="845" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cost_to_ledger" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#778797;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1420" y="845" />
+            <mxPoint as="targetPoint" x="1381" y="845" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="audit_feedback" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#337F76;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;dashed=1;dashPattern=7 5;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1200" y="174" />
+            <mxPoint as="targetPoint" x="59" y="540" />
+            <Array as="points">
+              <mxPoint x="1200" y="110" />
+              <mxPoint x="30" y="110" />
+              <mxPoint x="30" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cost_feedback" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#337F76;strokeWidth=2;startArrow=none;endArrow=block;endFill=1;endSize=7;dashed=1;dashPattern=7 5;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="489" y="845" />
+            <mxPoint as="targetPoint" x="411" y="590" />
+            <Array as="points">
+              <mxPoint x="450" y="845" />
+              <mxPoint x="450" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="title" value="核验成本感知的在线推测调度框架" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=32;fontStyle=1;fontColor=#203346;fontFamily=Microsoft YaHei;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="25" width="1110" height="55" />
+        </mxCell>
+        <mxCell id="draft_note" value="拟实现框架" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=0;fontColor=#778797;fontFamily=Microsoft YaHei;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1190" y="40" width="220" height="30" />
+        </mxCell>
+        <mxCell id="state_header" value="状态与证据" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fontColor=#203346;fontFamily=Microsoft YaHei;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="130" width="350" height="35" />
+        </mxCell>
+        <mxCell id="actions_header" value="执行动作" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fontColor=#203346;fontFamily=Microsoft YaHei;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1020" y="130" width="360" height="35" />
+        </mxCell>
+        <mxCell id="controller_header" value="在线决策控制器" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fontColor=#203346;fontFamily=Microsoft YaHei;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="510" y="190" width="390" height="40" />
+        </mxCell>
+        <mxCell id="fixed_cell" value="固定部署单元" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=0;fontColor=#778797;fontFamily=Microsoft YaHei;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="245" y="380" width="160" height="35" />
+        </mxCell>
+        <mxCell id="audit_feedback_label" value="审计结果回写" style="text;html=1;strokeColor=none;fillColor=white;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=0;fontColor=#337F76;fontFamily=Microsoft YaHei;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="605" y="94" width="200" height="32" />
+        </mxCell>
+        <mxCell id="legend" value="实线：决策与执行      虚线：证据更新" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=0;fontColor=#778797;fontFamily=Microsoft YaHei;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="490" y="930" width="890" height="30" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

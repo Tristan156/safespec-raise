@@ -1,0 +1,22 @@
+框架图
+核验成本感知的在线推测调度框架
+
+交付格式
+.drawio：可编辑的原生图元、文本及连接器，无内嵌位图。
+.svg：可编辑矢量文本与线条。
+.png：2920×1960，白底，供Word插入或预览。
+.pdf：矢量版，单页。
+
+构建方式
+build_framework.py以同一份节点、文字与连线路径生成drawio XML和SVG，geometry.json保存几何台账。由于drawio命令行不在PATH，本次PNG/PDF由现有Inkscape命令行从同几何SVG导出，没有声称来自drawio直接导出。正式在drawio编辑后应从drawio重新导出，以反映编辑后的样式。
+
+已检查
+scibox-diagram/scripts/check_layout.py --strict：顶点18、连接器14，FAIL 0、WARN 0。
+XML与SVG可解析，SVG无image节点，drawio无内嵌PNG/JPEG。
+已查看完整PNG和控制器／动作区域放大图两轮，核对文字留白、双门控语义、三分支、反馈方向、成本汇流与同族对齐。
+PDF单页且没有位图图像，文字为Microsoft YaHei字体子集，内容可提取。
+
+语义
+实线表示决策、执行与成本记录；青色虚线表示审计结果及耗时统计回写证据状态。
+图示为拟实现框架，没有描绘实测增益、集群部署、分布式推理或已获得的方法有效性结论。
+标题旁“拟实现框架”是工作稿提示，完成实现与验证后可在drawio或源脚本中删除。

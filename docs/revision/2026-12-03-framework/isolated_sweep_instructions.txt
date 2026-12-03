@@ -1,0 +1,38 @@
+用途
+本脚本从 safespec-raise 的 c7a77ba 版本 k 扫描脚本整理而来，只修复多模型结果隔离、运行身份记录、词表兼容性检查和事后配对。它没有引入新调度算法，不构成方法有效性验证。本次只做软件单元测试，没有下载模型或运行GPU。
+
+部署位置
+把 raise_k_sweep_isolated.py 放入原 safespec-raise 仓库的 experiments 目录。其父目录必须已有 safespec/spec_engine.py、raise_engine.py、data_loader.py。需要原项目的真实 LongBench 数据、Torch/Transformers 环境与已经下载完成的目标/草稿模型。本目录没有复制原引擎或数据，不可当成独立项目直接跑。
+
+运行前
+目标与草稿必须是可直接共享 token ID 的模型对。本脚本检查完整词表的 token→ID、特殊token映射、added-token属性及可用的fast tokenizer后端。仅属于同一模型家族或词表大小相等不足以证明兼容。检查失败即停止，没有强制绕过开关。跨家族不兼容的草稿不能用此引擎直接验证。
+
+每个模型对、每套参数、每轮独立测量使用新的绝对 --out-dir。不要把原 results_ksweep 中没有 manifest/run_id 的文件搬入新目录。运行记录包括配置、源代码哈希、模型路径和文件身份、词表摘要、GPU、软件版本与每个剖面的输入哈希。模型权重只记录文件名/大小/修改时间，没有执行大权重全文件SHA256。
+
+Linux服务器命令示例（把三个路径和输出路径替换为真实绝对路径）
+python experiments/raise_k_sweep_isolated.py --target /absolute/models/TARGET --draft /absolute/models/DRAFT --data-dir /absolute/data/longbench/data --out-dir /absolute/results/llama_pair_fp16_run01 --dtype fp16 --profiles all --limit 8 --repeats 2 --wait-proc ''
+
+不要照抄占位模型名。Qwen与Llama各有独立输出目录。--limit 8 --repeats 2 表示每剖面8条不同请求、每条重复2次，不能写成16条独立样本。
+
+无GPU的配置核查
+python experiments/raise_k_sweep_isolated.py --target /absolute/models/TARGET --draft /absolute/models/DRAFT --data-dir /absolute/data/longbench/data --out-dir /absolute/results/llama_pair_fp16_run01 --validate-only
+
+--validate-only 不导入torch、transformers或引擎，不建目录、不下载、不执行模型，只核查参数与已有manifest的配置是否匹配。它不会验证路径中的模型是否加载成功或实际词表是否兼容。完整词表、源文件、GPU与输入身份在正式运行开始、模型加载前核查。--help 同样不需要Torch。
+
+断点继续
+在同一命令后增加 --resume 才能使用已有manifest。模型、源代码、GPU、输入、配置等契约变化时停止，须用新目录。已完整完成的剖面逐格验证后跳过，执行中断导致缺格的剖面按原轮转顺序整组重跑。run.lock 存在时拒绝并发进入；进程被强制终止后，先确认没有实验仍在运行，再手动移除残留锁。
+
+纯离线重汇总
+python experiments/raise_k_sweep_isolated.py --out-dir /absolute/results/llama_pair_fp16_run01 --summarize-only
+
+仅读取manifest列出的本次文件，所有记录须有相同run_id和contract_sha256。按(profile, req, pass)与同遍AR事后配对，覆盖轮转中推测方法先于AR执行的情况。汇总包含每格一致性分子/分母、长度/内容差异，以及整体加权TPOT和逐请求TPOT均值两种明确区分的口径。该命令不导入Torch、不执行GPU，但会写回 ksweep_summary.json。
+
+原协议的边界
+生成调用保持原样。AR使用原greedy_decode，推测使用原raise_decode，固定k，M1开启，adapt_k=False、use_early_stop=False、eos_strict=False。EOS行为没有在此补丁中改写，零观测差异也不代表总体零风险。forward计数不等于GPU毫秒/能耗/集群资源预算，AR的target_fwd沿用原脚本的输出token数代理，并非独立插桩实测。不要把新汇总字段解释成已经完成了随机采样、多模型泛化或MCKP集群效果验证。
+
+计时沿用引擎原实现。本补丁未审计prefill同步边界和预热流程，主实验需单独核对并统一，不能据此宣称已经完成计时正确性验证。
+
+本机软件检查（临时合成记录只供软件测试）
+python -m unittest discover -s upgrade/experiments/checks -p test_isolated_sweep.py -v
+
+测试覆盖同遍/乱序配对、缺失/重复AR、外来run拒绝、manifest白名单隔离、残缺请求网格、旧目录拒绝、显式resume、模型配置变更、同大小不同token ID拒绝、特殊token不兼容，以及无重依赖的help/config分支。这些合成输入不作为论文实验数据输出。

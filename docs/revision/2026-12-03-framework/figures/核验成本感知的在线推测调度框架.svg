@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="980" viewBox="0 0 1460 980">
+<rect width="100%" height="100%" fill="white"/>
+<defs>
+<marker id="arrow355F88" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9 Z" fill="#355F88"/></marker>
+<marker id="arrow778797" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9 Z" fill="#778797"/></marker>
+<marker id="arrow337F76" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9 Z" fill="#337F76"/></marker>
+</defs>
+<rect x="490" y="175" width="430" height="540" rx="8" fill="none" stroke="#355F88" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="60" y="175" width="350" height="165" rx="8" fill="#EEF2F6" stroke="#6F8192" stroke-width="1.5"/>
+<rect x="60" y="465" width="350" height="150" rx="8" fill="#EEF2F6" stroke="#6F8192" stroke-width="1.5"/>
+<rect x="510" y="250" width="390" height="140" rx="8" fill="#EDF4FC" stroke="#355F88" stroke-width="1.5"/>
+<rect x="510" y="465" width="390" height="140" rx="8" fill="#EDF4FC" stroke="#355F88" stroke-width="1.5"/>
+<rect x="1020" y="175" width="360" height="150" rx="8" fill="#FFF4E7" stroke="#B17C3C" stroke-width="1.5"/>
+<rect x="1020" y="375" width="360" height="120" rx="8" fill="#F0F2F4" stroke="#7A8791" stroke-width="1.5"/>
+<rect x="1020" y="590" width="360" height="145" rx="8" fill="#EAF5F1" stroke="#39816D" stroke-width="1.5"/>
+<rect x="490" y="790" width="890" height="110" rx="8" fill="#EEF2F6" stroke="#6F8192" stroke-width="1.5"/>
+<rect x="60" y="680" width="350" height="220" rx="8" fill="#FAFBFC" stroke="#9AA6B1" stroke-width="1.5"/>
+<polyline points="235,341 235,464" fill="none" stroke="#355F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow355F88)"/>
+<polyline points="411,540 489,540" fill="none" stroke="#355F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow355F88)"/>
+<polyline points="921,440 960,440" fill="none" stroke="#355F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="960,250 960,662.5" fill="none" stroke="#355F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="960,250 1019,250" fill="none" stroke="#355F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow355F88)"/>
+<polyline points="960,435 1019,435" fill="none" stroke="#355F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow355F88)"/>
+<polyline points="960,662.5 1019,662.5" fill="none" stroke="#355F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow355F88)"/>
+<polyline points="1381,250 1420,250" fill="none" stroke="#778797" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1381,435 1420,435" fill="none" stroke="#778797" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1381,662.5 1420,662.5" fill="none" stroke="#778797" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1420,250 1420,845" fill="none" stroke="#778797" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1420,845 1381,845" fill="none" stroke="#778797" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow778797)"/>
+<polyline points="1200,174 1200,110 30,110 30,540 59,540" fill="none" stroke="#337F76" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow337F76)" stroke-dasharray="7 5"/>
+<polyline points="489,845 450,845 450,590 411,590" fill="none" stroke="#337F76" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow337F76)" stroke-dasharray="7 5"/>
+<text x="235.0" y="206.5" font-family="Microsoft YaHei" font-size="24" font-weight="600" fill="#203346" text-anchor="middle" dominant-baseline="central">请求与部署标识</text>
+<text x="235.0" y="240.5" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">请求剖面与长度区间</text>
+<text x="235.0" y="274.5" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">模型 · 精度 · 执行路径</text>
+<text x="235.0" y="308.5" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">剩余服务量 H</text>
+<text x="235.0" y="489.0" font-family="Microsoft YaHei" font-size="24" font-weight="600" fill="#203346" text-anchor="middle" dominant-baseline="central">证据状态</text>
+<text x="235.0" y="523.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">各动作审计／失配计数</text>
+<text x="235.0" y="557.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">配对时延与收益估计</text>
+<text x="235.0" y="591.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">(profile, k, epoch)</text>
+<text x="705.0" y="286.0" font-family="Microsoft YaHei" font-size="24" font-weight="600" fill="#203346" text-anchor="middle" dominant-baseline="central">主动核验选择</text>
+<text x="705.0" y="320.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">通过机会 × 剩余收益</text>
+<text x="705.0" y="354.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">核验成本与回本价值</text>
+<text x="705.0" y="501.0" font-family="Microsoft YaHei" font-size="24" font-weight="600" fill="#203346" text-anchor="middle" dominant-baseline="central">独立双门控</text>
+<text x="705.0" y="535.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">一致性门控 ∩ 收益下界</text>
+<text x="705.0" y="569.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">选择可服务动作</text>
+<text x="1200.0" y="216.0" font-family="Microsoft YaHei" font-size="24" font-weight="600" fill="#203346" text-anchor="middle" dominant-baseline="central">影子配对核验</text>
+<text x="1200.0" y="250.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">执行 AR 与候选动作</text>
+<text x="1200.0" y="284.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">返回 AR 结果</text>
+<text x="1200.0" y="401.0" font-family="Microsoft YaHei" font-size="24" font-weight="600" fill="#203346" text-anchor="middle" dominant-baseline="central">AR 服务</text>
+<text x="1200.0" y="435.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">无可部署动作</text>
+<text x="1200.0" y="469.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">直接返回 AR 结果</text>
+<text x="1200.0" y="628.5" font-family="Microsoft YaHei" font-size="24" font-weight="600" fill="#203346" text-anchor="middle" dominant-baseline="central">推测服务</text>
+<text x="1200.0" y="662.5" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">风险与收益门控均通过</text>
+<text x="1200.0" y="696.5" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">RAISE 执行</text>
+<text x="935.0" y="828.0" font-family="Microsoft YaHei" font-size="24" font-weight="600" fill="#203346" text-anchor="middle" dominant-baseline="central">完整成本账本</text>
+<text x="935.0" y="862.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">服务耗时 + 核验额外耗时 + 回退／切换开销</text>
+<text x="235.0" y="739.0" font-family="Microsoft YaHei" font-size="24" font-weight="600" fill="#203346" text-anchor="middle" dominant-baseline="central">证据生命周期</text>
+<text x="235.0" y="773.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">版本变化：重建证据</text>
+<text x="235.0" y="807.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">首次失配：本 epoch 淘汰</text>
+<text x="235.0" y="841.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#203346" text-anchor="middle" dominant-baseline="central">风险与收益独立判定</text>
+<text x="60" y="52.5" font-family="Microsoft YaHei" font-size="32" font-weight="600" fill="#203346" text-anchor="start" dominant-baseline="central">核验成本感知的在线推测调度框架</text>
+<text x="1410" y="55.0" font-family="Microsoft YaHei" font-size="20" font-weight="400" fill="#778797" text-anchor="end" dominant-baseline="central">拟实现框架</text>
+<text x="60" y="147.5" font-family="Microsoft YaHei" font-size="26" font-weight="600" fill="#203346" text-anchor="start" dominant-baseline="central">状态与证据</text>
+<text x="1020" y="147.5" font-family="Microsoft YaHei" font-size="26" font-weight="600" fill="#203346" text-anchor="start" dominant-baseline="central">执行动作</text>
+<text x="705.0" y="210.0" font-family="Microsoft YaHei" font-size="26" font-weight="600" fill="#203346" text-anchor="middle" dominant-baseline="central">在线决策控制器</text>
+<text x="245" y="397.5" font-family="Microsoft YaHei" font-size="20" font-weight="400" fill="#778797" text-anchor="start" dominant-baseline="central">固定部署单元</text>
+<rect x="605" y="94" width="200" height="32" fill="white"/>
+<text x="705.0" y="110.0" font-family="Microsoft YaHei" font-size="20" font-weight="400" fill="#337F76" text-anchor="middle" dominant-baseline="central">审计结果回写</text>
+<text x="935.0" y="945.0" font-family="Microsoft YaHei" font-size="20" font-weight="400" fill="#778797" text-anchor="middle" dominant-baseline="central">实线：决策与执行      虚线：证据更新</text>
+</svg>
