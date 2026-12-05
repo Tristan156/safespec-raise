@@ -1,0 +1,102 @@
+{
+  "reviewed_commit": "6945a37b2bb78c663b739ad25534535d75f9f696",
+  "review_date_local": "2026-12-05 Asia/Shanghai",
+  "scope": "Committed source and summaries only; no GPU execution or server raw-log access.",
+  "llama_lcc_decode_time_reduction_pct_from_reported_medians": 4.195948739148414,
+  "distill_median_mu_change_pct": 0.23913185348163335,
+  "distill_mean_profile_mu_change_pct": 2.1524335280867612,
+  "distill_pooled_mu_change_pct": 1.6467463479415745,
+  "distill_profiles_worse": [
+    "multifieldqa",
+    "lcc",
+    "gov_report",
+    "multi_news",
+    "repobench-p",
+    "hotpotqa-long"
+  ],
+  "uniform_gate_audit_count": 83,
+  "reported_38_vs_83_count_reduction_pct": 54.21686746987952,
+  "zero_failure_nmin_at_alpha_005": {
+    "0.1": 29,
+    "0.01": 299,
+    "0.001": 2995
+  },
+  "cost_probe_thresholds_not_actual_engine_boundary": {
+    "qwen": [
+      {
+        "L": 1024,
+        "mu_star": 4.380263924461474,
+        "less_than_4": false,
+        "less_than_5": true
+      },
+      {
+        "L": 2048,
+        "mu_star": 4.407777745461021,
+        "less_than_4": false,
+        "less_than_5": true
+      },
+      {
+        "L": 4096,
+        "mu_star": 4.546197524121526,
+        "less_than_4": false,
+        "less_than_5": true
+      },
+      {
+        "L": 6144,
+        "mu_star": 4.795929560636175,
+        "less_than_4": false,
+        "less_than_5": true
+      },
+      {
+        "L": 8192,
+        "mu_star": 5.011993254189789,
+        "less_than_4": false,
+        "less_than_5": false
+      },
+      {
+        "L": 12288,
+        "mu_star": 5.543530031933547,
+        "less_than_4": false,
+        "less_than_5": false
+      }
+    ],
+    "llama": [
+      {
+        "L": 1024,
+        "mu_star": 3.240660334839843,
+        "less_than_4": true,
+        "less_than_5": true
+      },
+      {
+        "L": 2048,
+        "mu_star": 3.233398861493082,
+        "less_than_4": true,
+        "less_than_5": true
+      },
+      {
+        "L": 4096,
+        "mu_star": 3.4519593004085833,
+        "less_than_4": true,
+        "less_than_5": true
+      },
+      {
+        "L": 6144,
+        "mu_star": 3.7540491448875923,
+        "less_than_4": true,
+        "less_than_5": true
+      },
+      {
+        "L": 8192,
+        "mu_star": 4.054607368700028,
+        "less_than_4": false,
+        "less_than_5": true
+      },
+      {
+        "L": 12288,
+        "mu_star": 4.240178327697158,
+        "less_than_4": false,
+        "less_than_5": true
+      }
+    ]
+  }
+}
