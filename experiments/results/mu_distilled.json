@@ -1,0 +1,69 @@
+{
+ "tag": "distilled_ep",
+ "draft": "draft_distilled/ep2",
+ "k": 4,
+ "rows": [
+  {
+   "profile": "multifieldqa",
+   "mu": 3.2736572890025575,
+   "rounds": 782,
+   "tokens": 2560
+  },
+  {
+   "profile": "lcc",
+   "mu": 3.4972677595628414,
+   "rounds": 732,
+   "tokens": 2560
+  },
+  {
+   "profile": "qasper",
+   "mu": 3.282051282051282,
+   "rounds": 780,
+   "tokens": 2560
+  },
+  {
+   "profile": "samsum-long",
+   "mu": 3.2947232947232945,
+   "rounds": 777,
+   "tokens": 2560
+  },
+  {
+   "profile": "gov_report",
+   "mu": 3.1960049937578026,
+   "rounds": 801,
+   "tokens": 2560
+  },
+  {
+   "profile": "qmsum",
+   "mu": 3.9628482972136223,
+   "rounds": 646,
+   "tokens": 2560
+  },
+  {
+   "profile": "multi_news",
+   "mu": 2.997658079625293,
+   "rounds": 854,
+   "tokens": 2560
+  },
+  {
+   "profile": "repobench-p",
+   "mu": 3.5261707988980717,
+   "rounds": 726,
+   "tokens": 2560
+  },
+  {
+   "profile": "hotpotqa-long",
+   "mu": 3.2323232323232323,
+   "rounds": 792,
+   "tokens": 2560
+  },
+  {
+   "profile": "narrativeqa",
+   "mu": 4.0,
+   "rounds": 640,
+   "tokens": 2560
+  }
+ ],
+ "mu_median": 3.2883872883872884,
+ "mu_mean": 3.4262705027157994
+}

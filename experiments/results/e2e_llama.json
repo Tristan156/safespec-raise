@@ -1,0 +1,44 @@
+{
+ "lcc": {
+  "k": 4,
+  "ar_med": 4.838,
+  "cand_med": 4.635,
+  "speedup": 1.0438,
+  "ar_minmax": [
+   4.46,
+   5.96
+  ],
+  "cand_minmax": [
+   3.38,
+   5.87
+  ]
+ },
+ "multi_news": {
+  "k": 2,
+  "ar_med": 5.402,
+  "cand_med": 6.468,
+  "speedup": 0.8352,
+  "ar_minmax": [
+   4.42,
+   6.19
+  ],
+  "cand_minmax": [
+   5.16,
+   8.42
+  ]
+ },
+ "qasper": {
+  "k": 2,
+  "ar_med": 5.658,
+  "cand_med": 7.917,
+  "speedup": 0.7147,
+  "ar_minmax": [
+   2.98,
+   7.78
+  ],
+  "cand_minmax": [
+   3.53,
+   10.6
+  ]
+ }
+}

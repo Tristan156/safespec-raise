@@ -1,0 +1,69 @@
+{
+ "tag": "llama_full",
+ "draft": "/home/user/models/LLM/Llama-3.2-1B-Instruct",
+ "k": 4,
+ "rows": [
+  {
+   "profile": "multifieldqa",
+   "mu": 3.454790823211876,
+   "rounds": 741,
+   "tokens": 2560
+  },
+  {
+   "profile": "lcc",
+   "mu": 3.6887608069164264,
+   "rounds": 694,
+   "tokens": 2560
+  },
+  {
+   "profile": "qasper",
+   "mu": 3.404255319148936,
+   "rounds": 752,
+   "tokens": 2560
+  },
+  {
+   "profile": "samsum-long",
+   "mu": 3.156596794081381,
+   "rounds": 811,
+   "tokens": 2560
+  },
+  {
+   "profile": "gov_report",
+   "mu": 3.4224598930481283,
+   "rounds": 748,
+   "tokens": 2560
+  },
+  {
+   "profile": "qmsum",
+   "mu": 3.5457063711911356,
+   "rounds": 722,
+   "tokens": 2560
+  },
+  {
+   "profile": "multi_news",
+   "mu": 3.342036553524804,
+   "rounds": 766,
+   "tokens": 2560
+  },
+  {
+   "profile": "repobench-p",
+   "mu": 3.6260623229461757,
+   "rounds": 706,
+   "tokens": 2560
+  },
+  {
+   "profile": "hotpotqa-long",
+   "mu": 3.381770145310436,
+   "rounds": 757,
+   "tokens": 2560
+  },
+  {
+   "profile": "narrativeqa",
+   "mu": 3.1920199501246884,
+   "rounds": 802,
+   "tokens": 2560
+  }
+ ],
+ "mu_median": 3.4133576060985322,
+ "mu_mean": 3.4214458979503988
+}
