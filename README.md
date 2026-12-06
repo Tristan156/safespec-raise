@@ -1,5 +1,7 @@
 # safespec-raise
 
+> **2026-12-06 新实验入口**：[成本感知免草稿推测解码：代码、理论与两天计划](docs/revision/2026-12-06-cost-aware-lookup/README.md)。统一 AR/lookup 执行语义，对照固定深度、接受率启发式和两项消融；此处尚不报告该实验包的 GPU 加速结果。
+
 [![smoke-test](https://github.com/Tristan156/safespec-raise/actions/workflows/smoke-test.yml/badge.svg)](https://github.com/Tristan156/safespec-raise/actions/workflows/smoke-test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Release](https://img.shields.io/badge/release-v1.0.0-blue.svg)](CHANGELOG.md)
