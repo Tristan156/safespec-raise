@@ -1,0 +1,23 @@
+{
+ "tag": "hf_calib_summary",
+ "L": 2400,
+ "executor": "HF_generate_path",
+ "t1_call_ms": 236.5,
+ "fixed_call_overhead_ms": 216.62,
+ "step_target_ms": 19.87,
+ "step_draft_ms": 10.28,
+ "custom_engine_reference": {
+  "step_draft_ms": 10.2,
+  "step_target_ms": 20.0,
+  "note": "Llama pair: gamma=0.508 x t1=20ms -> t_d=10.2ms; block step ~ t1"
+ },
+ "step_cost_match": true,
+ "decomposition": {
+  "predicted_speedup_custom_constants": 1.128,
+  "measured_speedup_median_ratio": 0.9387,
+  "measured_speedup_per_request_median": 1.011,
+  "gap_attribution": "per-round executor overhead: 124 alignment re-prefills (~93ms/request, ~3%) + candidate-management Python cost per round",
+  "conclusion": "per-STEP constants are executor-independent; the criterion margin (1.13x) is consumed by per-ROUND executor constants - feasibility must be established on the actual execution stack"
+ },
+ "lossless_note": "19/20 token-identical vs AR under the SAME deployment (mature executor) - one divergence; additional evidence for implementation-level non-losslessness (3.5)"
+}
