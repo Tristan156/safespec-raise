@@ -107,7 +107,7 @@ def main():
         results[prof] = dict(k=k, stop=stop_reason, stop_at=stop_at,
                              audits=cert.audits, mismatches=cert.mismatches,
                              elapsed_s=round(el, 1), deltas=round(sum(deltas)/max(len(deltas),1), 2))
-        print(f"[{prof:14s}] k={k} | 4090判定: {llama判据:见calib} | A100: {stop_reason}@{stop_at} "
+        print(f"[{prof:14s}] k={k} | A100: {stop_reason}@{stop_at} "
               f"(audits={cert.audits}, mism={cert.mismatches}, {el:.0f}s)", flush=True)
 
     n_fail = sum(1 for v in results.values() if v["stop"] == "risk_fail")

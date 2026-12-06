@@ -1,0 +1,97 @@
+{
+ "eps": 0.1,
+ "alpha": 0.05,
+ "nmin": 29,
+ "results": {
+  "repobench-p": {
+   "k": 4,
+   "stop": "risk_pass",
+   "stop_at": 28,
+   "audits": 29,
+   "mismatches": 0,
+   "elapsed_s": 232.6,
+   "deltas": 8.83
+  },
+  "lcc": {
+   "k": 4,
+   "stop": "risk_fail",
+   "stop_at": 16,
+   "audits": 17,
+   "mismatches": 1,
+   "elapsed_s": 106.1,
+   "deltas": -4.11
+  },
+  "multi_news": {
+   "k": 4,
+   "stop": "risk_fail",
+   "stop_at": 5,
+   "audits": 6,
+   "mismatches": 1,
+   "elapsed_s": 36.4,
+   "deltas": 10.31
+  },
+  "qmsum": {
+   "k": 4,
+   "stop": "risk_fail",
+   "stop_at": 9,
+   "audits": 10,
+   "mismatches": 1,
+   "elapsed_s": 84.8,
+   "deltas": 22.76
+  },
+  "samsum-long": {
+   "k": 4,
+   "stop": "risk_fail",
+   "stop_at": 13,
+   "audits": 14,
+   "mismatches": 1,
+   "elapsed_s": 121.9,
+   "deltas": 35.07
+  },
+  "multifieldqa": {
+   "k": 4,
+   "stop": "risk_fail",
+   "stop_at": 2,
+   "audits": 3,
+   "mismatches": 1,
+   "elapsed_s": 22.5,
+   "deltas": 9.54
+  },
+  "hotpotqa-long": {
+   "k": 4,
+   "stop": "risk_fail",
+   "stop_at": 1,
+   "audits": 2,
+   "mismatches": 1,
+   "elapsed_s": 18.2,
+   "deltas": 36.3
+  },
+  "gov_report": {
+   "k": 4,
+   "stop": "risk_fail",
+   "stop_at": 0,
+   "audits": 1,
+   "mismatches": 1,
+   "elapsed_s": 8.7,
+   "deltas": 21.8
+  },
+  "qasper": {
+   "k": 4,
+   "stop": "risk_fail",
+   "stop_at": 2,
+   "audits": 3,
+   "mismatches": 1,
+   "elapsed_s": 20.1,
+   "deltas": 9.1
+  },
+  "narrativeqa": {
+   "k": 4,
+   "stop": "risk_fail",
+   "stop_at": 2,
+   "audits": 3,
+   "mismatches": 1,
+   "elapsed_s": 25.7,
+   "deltas": 20.24
+  }
+ }
+}
