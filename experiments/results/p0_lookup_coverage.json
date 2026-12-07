@@ -1,0 +1,59 @@
+{
+ "tag": "p0_lookup_coverage",
+ "total_pos": 208640,
+ "avail_pos": 147175,
+ "coverage": 0.7054016487730062,
+ "mean_available_len": 7.983033803295396,
+ "per_profile": {
+  "multifieldqa": {
+   "pos": 14080,
+   "avail": 10288,
+   "coverage": 0.7306818181818182
+  },
+  "lcc": {
+   "pos": 25600,
+   "avail": 19252,
+   "coverage": 0.75203125
+  },
+  "qasper": {
+   "pos": 20480,
+   "avail": 13254,
+   "coverage": 0.64716796875
+  },
+  "samsum-long": {
+   "pos": 20480,
+   "avail": 12567,
+   "coverage": 0.613623046875
+  },
+  "gov_report": {
+   "pos": 20480,
+   "avail": 15195,
+   "coverage": 0.741943359375
+  },
+  "qmsum": {
+   "pos": 20480,
+   "avail": 15542,
+   "coverage": 0.75888671875
+  },
+  "multi_news": {
+   "pos": 20480,
+   "avail": 12129,
+   "coverage": 0.592236328125
+  },
+  "repobench-p": {
+   "pos": 25600,
+   "avail": 20112,
+   "coverage": 0.785625
+  },
+  "hotpotqa-long": {
+   "pos": 20480,
+   "avail": 14339,
+   "coverage": 0.700146484375
+  },
+  "narrativeqa": {
+   "pos": 20480,
+   "avail": 14497,
+   "coverage": 0.707861328125
+  }
+ }
+}
