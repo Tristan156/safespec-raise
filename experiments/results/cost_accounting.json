@@ -1,0 +1,59 @@
+{
+ "tag": "cost_accounting",
+ "calib_s": 10.2,
+ "audits": {
+  "repobench-p": {
+   "n": 5,
+   "sec": 45.3
+  },
+  "lcc": {
+   "n": 29,
+   "sec": 203.3
+  },
+  "multi_news": {
+   "n": 1,
+   "sec": 7.7
+  },
+  "qmsum": {
+   "n": 15,
+   "sec": 172.3
+  },
+  "samsum-long": {
+   "n": 1,
+   "sec": 11.7
+  },
+  "multifieldqa": {
+   "n": 3,
+   "sec": 31.5
+  },
+  "hotpotqa-long": {
+   "n": 5,
+   "sec": 60.1
+  },
+  "gov_report": {
+   "n": 5,
+   "sec": 64.6
+  },
+  "qasper": {
+   "n": 5,
+   "sec": 59.0
+  },
+  "narrativeqa": {
+   "n": 14,
+   "sec": 227.6
+  }
+ },
+ "total_audit_s": 883.1,
+ "a100_lcc": {
+  "t_ar": 2.905,
+  "t_spec": 3.094,
+  "per_req_saving": -0.189
+ },
+ "lcc_4090": {
+  "baseline": 3.5,
+  "candidate": 3.348,
+  "saving_per_req": 0.152,
+  "payback_H": 1404
+ },
+ "note": "全部输入为实测：hf_calib（标定）、gate_sweep_a100（核验）、unified_e2e（稳态）"
+}

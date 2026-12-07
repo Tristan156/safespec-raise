@@ -1,0 +1,90 @@
+{
+ "tag": "controller_replay",
+ "nm": 29,
+ "H": 1000,
+ "cells": {
+  "repobench-p": {
+   "audits_needed": 5,
+   "consistent": false,
+   "perf_delta": 47.77,
+   "audit_seconds": 45.3,
+   "dual_pass": false
+  },
+  "lcc": {
+   "audits_needed": 29,
+   "consistent": true,
+   "perf_delta": 27.75,
+   "audit_seconds": 203.3,
+   "dual_pass": false
+  },
+  "multi_news": {
+   "audits_needed": 1,
+   "consistent": false,
+   "perf_delta": 58.79,
+   "audit_seconds": 7.7,
+   "dual_pass": false
+  },
+  "qmsum": {
+   "audits_needed": 15,
+   "consistent": false,
+   "perf_delta": 25.45,
+   "audit_seconds": 172.3,
+   "dual_pass": false
+  },
+  "samsum-long": {
+   "audits_needed": 1,
+   "consistent": false,
+   "perf_delta": 26.48,
+   "audit_seconds": 11.7,
+   "dual_pass": false
+  },
+  "multifieldqa": {
+   "audits_needed": 3,
+   "consistent": false,
+   "perf_delta": 25.66,
+   "audit_seconds": 31.5,
+   "dual_pass": false
+  },
+  "hotpotqa-long": {
+   "audits_needed": 5,
+   "consistent": false,
+   "perf_delta": 29.15,
+   "audit_seconds": 60.1,
+   "dual_pass": false
+  },
+  "gov_report": {
+   "audits_needed": 5,
+   "consistent": false,
+   "perf_delta": 7.34,
+   "audit_seconds": 64.6,
+   "dual_pass": false
+  },
+  "qasper": {
+   "audits_needed": 5,
+   "consistent": false,
+   "perf_delta": 40.62,
+   "audit_seconds": 59.0,
+   "dual_pass": false
+  },
+  "narrativeqa": {
+   "audits_needed": 14,
+   "consistent": false,
+   "perf_delta": 35.15,
+   "audit_seconds": 227.6,
+   "dual_pass": false
+  }
+ },
+ "feasible": {
+  "multifieldqa": true,
+  "lcc": true,
+  "qasper": true,
+  "samsum-long": false,
+  "gov_report": false,
+  "qmsum": false,
+  "multi_news": true,
+  "repobench-p": false,
+  "hotpotqa-long": false,
+  "narrativeqa": false
+ },
+ "payback_min_H": 676.6666666666667
+}
