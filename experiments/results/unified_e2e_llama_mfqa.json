@@ -1,0 +1,195 @@
+{
+ "tag": "unified_e2e",
+ "profile": "multifieldqa",
+ "k": 4,
+ "executor": "HF_assisted_generation_constant",
+ "n": 20,
+ "speedup_median": 0.6891,
+ "speedup_mean": 0.6952,
+ "t_ar_median": 3.935,
+ "t_spec_median": 5.711,
+ "lossless_frac": 0.9,
+ "n_repre": 120,
+ "rows": [
+  {
+   "req": 0,
+   "ctx": 2186,
+   "t_ar": 3.772,
+   "t_spec": 2.967,
+   "speedup": 1.2711,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 1,
+   "ctx": 7370,
+   "t_ar": 3.656,
+   "t_spec": 7.181,
+   "speedup": 0.5091,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 2,
+   "ctx": 5640,
+   "t_ar": 3.421,
+   "t_spec": 5.24,
+   "speedup": 0.6529,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 3,
+   "ctx": 4970,
+   "t_ar": 3.364,
+   "t_spec": 5.997,
+   "speedup": 0.5609,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 4,
+   "ctx": 8192,
+   "t_ar": 3.964,
+   "t_spec": 7.909,
+   "speedup": 0.5012,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 5,
+   "ctx": 6345,
+   "t_ar": 3.859,
+   "t_spec": 5.0,
+   "speedup": 0.7719,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 6,
+   "ctx": 8192,
+   "t_ar": 4.043,
+   "t_spec": 6.058,
+   "speedup": 0.6673,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 7,
+   "ctx": 8192,
+   "t_ar": 4.428,
+   "t_spec": 6.219,
+   "speedup": 0.7119,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 8,
+   "ctx": 7456,
+   "t_ar": 4.162,
+   "t_spec": 7.361,
+   "speedup": 0.5654,
+   "tokens": 128,
+   "lossless": false
+  },
+  {
+   "req": 9,
+   "ctx": 8192,
+   "t_ar": 4.093,
+   "t_spec": 5.96,
+   "speedup": 0.6866,
+   "tokens": 128,
+   "lossless": false
+  },
+  {
+   "req": 10,
+   "ctx": 3768,
+   "t_ar": 3.219,
+   "t_spec": 3.655,
+   "speedup": 0.8809,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 11,
+   "ctx": 6415,
+   "t_ar": 4.06,
+   "t_spec": 5.461,
+   "speedup": 0.7433,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 12,
+   "ctx": 7673,
+   "t_ar": 3.959,
+   "t_spec": 7.594,
+   "speedup": 0.5213,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 13,
+   "ctx": 5685,
+   "t_ar": 4.272,
+   "t_spec": 6.147,
+   "speedup": 0.695,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 14,
+   "ctx": 6938,
+   "t_ar": 4.085,
+   "t_spec": 4.301,
+   "speedup": 0.9499,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 15,
+   "ctx": 6576,
+   "t_ar": 3.912,
+   "t_spec": 4.806,
+   "speedup": 0.814,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 16,
+   "ctx": 1954,
+   "t_ar": 2.957,
+   "t_spec": 3.029,
+   "speedup": 0.9763,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 17,
+   "ctx": 8192,
+   "t_ar": 4.284,
+   "t_spec": 7.374,
+   "speedup": 0.5809,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 18,
+   "ctx": 5921,
+   "t_ar": 3.776,
+   "t_spec": 3.26,
+   "speedup": 1.1586,
+   "tokens": 128,
+   "lossless": true
+  },
+  {
+   "req": 19,
+   "ctx": 3821,
+   "t_ar": 3.247,
+   "t_spec": 4.563,
+   "speedup": 0.7116,
+   "tokens": 128,
+   "lossless": true
+  }
+ ]
+}
