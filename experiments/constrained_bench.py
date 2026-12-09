@@ -15,7 +15,8 @@ if str(ROOT) not in sys.path:
 
 import torch
 from experiments.lookup_bench import (load_requests, length_bucket, measure_costs,
-                                      _sync, _crop, AcceptanceHeuristic)
+                                      _sync, AcceptanceHeuristic)
+from safespec.lookup_engine import _crop_cache
 from safespec.lookup_engine import SuffixIndex
 from safespec.cost_aware_policy import CostTable, SurvivalEstimator, CostAwarePolicy
 from safespec.constrained_policy import (ConstrainedPolicy, TVLedger,
@@ -25,6 +26,7 @@ from transformers.utils import logging as hl
 hl.set_verbosity_error(); hl.disable_progress_bar()
 
 
+@torch.inference_mode()
 def tv_label_decode(model, prompt_ids, max_new_tokens, eos_ids, K=8,
                     max_k=8, min_match=2, max_match=8):
     """校准用：与 decode_lookup 同环，但逐提交位置捕获 softmax 并记精确 TV。"""
@@ -55,19 +57,19 @@ def tv_label_decode(model, prompt_ids, max_new_tokens, eos_ids, K=8,
         past = output.past_key_values
         logits = output.logits[0]
         predictions = logits.argmax(dim=-1).tolist()
-        del output
         matched = 0
         while matched < chosen and avail_tokens[matched] == predictions[matched]:
             matched += 1
         for pos in range(min(matched + 1, chosen)):
             probs = torch.softmax(logits[pos], dim=-1)
             tv.record(bucket, exact_tv_topk(probs.tolist(), K))
+        del logits, output
         committed = [pending] + avail_tokens[:matched]
         for pos, t in enumerate(committed):
             if t in eos_ids:
                 committed = committed[:pos + 1]; break
         generated.extend(committed)
-        past = _crop(past, len(prompt_ids) + len(generated))
+        past = _crop_cache(past, len(prompt_ids) + len(generated))
         index.extend(committed[1:])
         if committed[-1] in eos_ids or len(generated) >= max_new_tokens:
             break
@@ -80,6 +82,7 @@ def main():
     ap.add_argument("--target", default="/home/user/models/LLM/Qwen2.5-7B-Instruct")
     ap.add_argument("--data-dir", default="/home/user/code/safespec-cert/data/longbench/data")
     ap.add_argument("--profiles", default="lcc,repobench-p")
+    ap.add_argument("--prompts-jsonl", default=None)
     ap.add_argument("--out", default="/home/user/code/safespec-cert/constrained_bench.jsonl")
     ap.add_argument("--methods", default="ar,fixed4,cost_aware,constrained")
     ap.add_argument("--calib-limit", type=int, default=6)
@@ -147,11 +150,12 @@ def main():
                     tvl.record(b, v)
         tv_ledgers[prof] = tvl
 
-        # conformal 残差：预测完成（标定成本×轮数估计） vs 实际（wall）
+        # conformal 残差：预测完成 vs 实际——用部署同款 decode_lookup（无 TV 开销）
+        from safespec.lookup_engine import decode_lookup
         for r in rows_p:
             pred_ms = args.max_new_tokens * merged[r["context_bucket"]].cost(0)
             t0 = time.perf_counter()
-            _ = tv_label_decode(model, r["prompt_ids"], args.max_new_tokens, eos_ids)
+            decode_lookup(model, r["prompt_ids"], args.max_new_tokens, eos_ids, max_k=0)
             resid.append(pred_ms - (time.perf_counter() - t0) * 1000)
         estimators[prof] = est
     calib_seconds = time.perf_counter() - cal_started
@@ -197,7 +201,8 @@ def main():
                     model, r["prompt_ids"], args.max_new_tokens, eos_ids,
                     choose_k=(pol.choose if pol else
                               (lambda a, rm, b: min(mk, a, max(rm - 1, 0)))),
-                    max_k=mk, observe=(pol.observe if pol else None),
+                    max_k=mk,
+                    observe=(pol.observe if (pol is not None and m == "constrained") else None),
                     record_rounds=False)
                 dt = time.perf_counter() - t0
                 ts.append(dt); tps.append(dt / max(len(res["tokens"]), 1) * 1000)
