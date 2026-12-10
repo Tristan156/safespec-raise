@@ -1,0 +1,36 @@
+W1210 10:16:15.455000 113745 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1210 10:16:15.480000 113745 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+[calib] 118s | conformal q̂=257ms (α=0.1)
+[lcc/lcc:30] ar=2.574s fixed4=2.407s cost_aware=2.296s constrained=2.512s
+[lcc/lcc:31] ar=3.145s fixed4=2.447s cost_aware=2.164s constrained=2.517s
+[lcc/lcc:32] ar=2.694s fixed4=1.647s cost_aware=1.564s constrained=2.075s
+[lcc/lcc:33] ar=2.502s fixed4=2.117s cost_aware=1.927s constrained=2.303s
+[lcc/lcc:34] ar=2.358s fixed4=1.981s cost_aware=1.875s constrained=2.375s
+[lcc/lcc:35] ar=2.527s fixed4=1.167s cost_aware=1.159s constrained=1.532s
+[lcc/lcc:36] ar=2.37s fixed4=1.678s cost_aware=1.565s constrained=1.703s
+[lcc/lcc:37] ar=2.373s fixed4=2.011s cost_aware=1.963s constrained=2.384s
+[lcc/lcc:38] ar=2.387s fixed4=2.168s cost_aware=2.331s constrained=2.426s
+[lcc/lcc:39] ar=2.49s fixed4=1.786s cost_aware=1.745s constrained=2.317s
+[lcc/lcc:40] ar=2.494s fixed4=2.02s cost_aware=1.982s constrained=2.194s
+[lcc/lcc:41] ar=2.457s fixed4=1.051s cost_aware=0.818s constrained=1.035s
+[repobench-p/repobench-p:30] ar=3.487s fixed4=3.384s cost_aware=3.146s constrained=3.258s
+[repobench-p/repobench-p:31] ar=2.72s fixed4=2.594s cost_aware=2.613s constrained=2.728s
+[repobench-p/repobench-p:32] ar=3.274s fixed4=2.537s cost_aware=2.438s constrained=3.275s
+[repobench-p/repobench-p:33] ar=3.265s fixed4=2.798s cost_aware=2.552s constrained=3.343s
+[repobench-p/repobench-p:34] ar=3.289s fixed4=3.199s cost_aware=3.182s constrained=3.289s
+[repobench-p/repobench-p:35] ar=3.099s fixed4=2.883s cost_aware=2.598s constrained=3.11s
+[repobench-p/repobench-p:36] ar=2.781s fixed4=1.753s cost_aware=1.63s constrained=2.824s
+[repobench-p/repobench-p:37] ar=3.249s fixed4=3.628s cost_aware=3.69s constrained=3.344s
+[repobench-p/repobench-p:38] ar=3.227s fixed4=2.119s cost_aware=1.777s constrained=3.325s
+[repobench-p/repobench-p:39] ar=2.831s fixed4=2.823s cost_aware=2.741s constrained=3.029s
+[repobench-p/repobench-p:40] ar=3.018s fixed4=2.9s cost_aware=2.904s constrained=2.996s
+[repobench-p/repobench-p:41] ar=3.286s fixed4=3.073s cost_aware=2.915s constrained=3.388s
+
+=== 汇总（相对 ar 的墙钟比，<1 为加速）===
+方法                  中位总时    中位TPOT   vs ar
+ar                 2.751      21.5   1.000
+fixed4             2.288      17.9   0.832
+cost_aware         2.230      17.4   0.811
+constrained        2.623      20.5   0.953
+
+[done] constrained_bench_clean.jsonl | 校准 118s | conformal q̂=257ms
