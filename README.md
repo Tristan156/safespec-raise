@@ -6,6 +6,8 @@
 
 **长上下文推测解码的收益判据与增量回退调度** —— 参考实现。
 
+> **增量回退调度补充实验**　[GPU 配对消融与结果复核](experiments/repair_ablation/README.md) · [服务器运行提示词](experiments/repair_ablation/SERVER_PROMPT.md)
+
 <details>
 <summary><b>English summary</b>（英文摘要，向下滚动看中文正文）</summary>
 
