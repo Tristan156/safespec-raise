@@ -1,0 +1,227 @@
+{
+  "n_requests": 80,
+  "repeats": 3,
+  "request_counts_all_repeats": {
+    "identical_outputs": 71,
+    "identical_trace": 71,
+    "identical_output_and_trace": 71,
+    "merged_equals_ar": 70,
+    "split_equals_ar": 75,
+    "merged_equals_archive": 80,
+    "ar_equals_archive": 80,
+    "merged_trace_equals_archive": 80
+  },
+  "all_requests_included": true,
+  "bootstrap_samples": 1000,
+  "seed": 42,
+  "call_counts_by_pass": [
+    {
+      "repeat": 0,
+      "methods": {
+        "ar": {
+          "calls": 10009,
+          "forward_rounds": 10009,
+          "proposals": 0,
+          "matched": 0,
+          "mismatch": 0,
+          "mergeable": 0,
+          "repair_alone": 0,
+          "repair_exit": 0,
+          "terminal": 80,
+          "tokens": 10089
+        },
+        "merged": {
+          "calls": 5966,
+          "forward_rounds": 5966,
+          "proposals": 21010,
+          "matched": 4070,
+          "mismatch": 2485,
+          "mergeable": 1231,
+          "repair_alone": 1240,
+          "repair_exit": 14,
+          "terminal": 53,
+          "tokens": 10089
+        },
+        "split": {
+          "calls": 7209,
+          "forward_rounds": 5973,
+          "proposals": 21040,
+          "matched": 4064,
+          "mismatch": 2490,
+          "mergeable": 1236,
+          "repair_alone": 1241,
+          "repair_exit": 13,
+          "terminal": 52,
+          "tokens": 10089
+        }
+      },
+      "actual_extra_calls": 1243,
+      "changed_traces": 9
+    },
+    {
+      "repeat": 1,
+      "methods": {
+        "ar": {
+          "calls": 10009,
+          "forward_rounds": 10009,
+          "proposals": 0,
+          "matched": 0,
+          "mismatch": 0,
+          "mergeable": 0,
+          "repair_alone": 0,
+          "repair_exit": 0,
+          "terminal": 80,
+          "tokens": 10089
+        },
+        "merged": {
+          "calls": 5966,
+          "forward_rounds": 5966,
+          "proposals": 21010,
+          "matched": 4070,
+          "mismatch": 2485,
+          "mergeable": 1231,
+          "repair_alone": 1240,
+          "repair_exit": 14,
+          "terminal": 53,
+          "tokens": 10089
+        },
+        "split": {
+          "calls": 7209,
+          "forward_rounds": 5973,
+          "proposals": 21040,
+          "matched": 4064,
+          "mismatch": 2490,
+          "mergeable": 1236,
+          "repair_alone": 1241,
+          "repair_exit": 13,
+          "terminal": 52,
+          "tokens": 10089
+        }
+      },
+      "actual_extra_calls": 1243,
+      "changed_traces": 9
+    },
+    {
+      "repeat": 2,
+      "methods": {
+        "ar": {
+          "calls": 10009,
+          "forward_rounds": 10009,
+          "proposals": 0,
+          "matched": 0,
+          "mismatch": 0,
+          "mergeable": 0,
+          "repair_alone": 0,
+          "repair_exit": 0,
+          "terminal": 80,
+          "tokens": 10089
+        },
+        "merged": {
+          "calls": 5966,
+          "forward_rounds": 5966,
+          "proposals": 21010,
+          "matched": 4070,
+          "mismatch": 2485,
+          "mergeable": 1231,
+          "repair_alone": 1240,
+          "repair_exit": 14,
+          "terminal": 53,
+          "tokens": 10089
+        },
+        "split": {
+          "calls": 7209,
+          "forward_rounds": 5973,
+          "proposals": 21040,
+          "matched": 4064,
+          "mismatch": 2490,
+          "mergeable": 1236,
+          "repair_alone": 1241,
+          "repair_exit": 13,
+          "terminal": 52,
+          "tokens": 10089
+        }
+      },
+      "actual_extra_calls": 1243,
+      "changed_traces": 9
+    }
+  ],
+  "time_ratios": {
+    "decode_seconds": {
+      "split_over_merged": {
+        "n_requests": 80,
+        "speedup": 1.1484397908235258,
+        "saved_seconds": 35.727307429071516,
+        "speedup_ci95": [
+          1.1187155398050217,
+          1.1796497355713915
+        ],
+        "faster_requests": 77,
+        "numerator_seconds": 276.4128219455015,
+        "denominator_seconds": 240.68551451642998
+      },
+      "ar_over_merged": {
+        "n_requests": 80,
+        "speedup": 1.246436086158669,
+        "saved_seconds": 59.313596192514524,
+        "speedup_ci95": [
+          1.180460002543779,
+          1.3263182137220735
+        ],
+        "faster_requests": 66,
+        "numerator_seconds": 299.9991107089445,
+        "denominator_seconds": 240.68551451642998
+      },
+      "ar_over_split": {
+        "n_requests": 80,
+        "speedup": 1.0853299372924652,
+        "saved_seconds": 23.586288763443008,
+        "speedup_ci95": [
+          1.0277598836890742,
+          1.1563186102291612
+        ],
+        "faster_requests": 46,
+        "numerator_seconds": 299.9991107089445,
+        "denominator_seconds": 276.4128219455015
+      }
+    },
+    "total_seconds": {
+      "split_over_merged": {
+        "n_requests": 80,
+        "speedup": 1.119043029062908,
+        "saved_seconds": 36.33256499399431,
+        "speedup_ci95": [
+          1.0933771406481085,
+          1.1473214125685292
+        ],
+        "faster_requests": 76,
+        "numerator_seconds": 341.5378784004133,
+        "denominator_seconds": 305.205313406419
+      },
+      "ar_over_merged": {
+        "n_requests": 80,
+        "speedup": 1.1817287868919393,
+        "saved_seconds": 55.46459135832265,
+        "speedup_ci95": [
+          1.1304865133554582,
+          1.241815693653032
+        ],
+        "faster_requests": 65,
+        "numerator_seconds": 360.66990476474166,
+        "denominator_seconds": 305.205313406419
+      },
+      "ar_over_split": {
+        "n_requests": 80,
+        "speedup": 1.0560172899531168,
+        "saved_seconds": 19.13202636432834,
+        "speedup_ci95": [
+          1.008028818717881,
+          1.1114256998316978
+        ],
+        "faster_requests": 44,
+        "numerator_seconds": 360.66990476474166,
+        "denominator_seconds": 341.5378784004133
+      }
+    }
+  },
+  "smoke_subset": false
+}
