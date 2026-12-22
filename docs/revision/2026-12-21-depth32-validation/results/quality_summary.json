@@ -1,0 +1,459 @@
+{
+ "schema": "safespec.depth32_quality_bundle.v1",
+ "note": "LongBench v1 official metrics.py; score scale 0-100; within-request repeat median then task mean; paired difference = method - same-batch AR. Equal/near mean scores do not establish equivalence.",
+ "metrics": "THUDM/LongBench LongBench/metrics.py (v1), commit 2e00731f8d0bff23dc4325161044d0ed8af94c1e, sha256 e22e2a2662e0f7e683137fa3541f64edb6a801e9138d16d2f3459a6ab9941323",
+ "batches": {
+  "main_clean": {
+   "created_utc": "2026-12-21T08:37:26.970720+00:00",
+   "n_unique_requests": 80,
+   "methods": [
+    "ar",
+    "fixed2",
+    "fixed4",
+    "fixed8",
+    "heuristic",
+    "cost_aware",
+    "no_cost",
+    "pooled"
+   ],
+   "versions": {
+    "transformers": "5.15.0",
+    "tokenizers": "0.22.2",
+    "rouge": "1.0.1",
+    "fuzzywuzzy": "0.18.0",
+    "python-Levenshtein": null,
+    "jieba": "0.42.1"
+   },
+   "expected_repeats": 3,
+   "archive_sha256": "356e80376dacc3676b9d9477c95d9d099f501961c740e7beaf0f4270d874e11d",
+   "metrics_sha256": "e22e2a2662e0f7e683137fa3541f64edb6a801e9138d16d2f3459a6ab9941323",
+   "tokenizer_config_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+   "reference_files_sha256": {
+    "multi_news": "f8817c00af317c2d7f81128f334bcfe5780c6c2a515d5c96811aa0ddf8b5ee6b",
+    "lcc": "a35809a88d899f61c116690b12f9e96d443238852cedc1a9fe48d85bff6f7aa1",
+    "repobench-p": "919a4439e2a84ebb25bacc39ac3b3269a7641af6e02ae205ed78d8c53dfe3568",
+    "qasper": "29aa07d2a63f36f4fb8e8cd200a3428ee3126d750bde6af1c8f9bc41c2366854"
+   },
+   "score_scale": "0-100; within-request repeat median, then task mean",
+   "comparison": "paired quality difference in score points relative to same-batch AR; no non-inferiority guarantee",
+   "source_model_type": "qwen2",
+   "by_task": {
+    "lcc": {
+     "ar": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed2": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed4": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed8": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     },
+     "heuristic": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     },
+     "cost_aware": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     },
+     "no_cost": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     },
+     "pooled": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     }
+    },
+    "multi_news": {
+     "ar": {
+      "n": 20,
+      "mean_score": 25.314149882890547,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed2": {
+      "n": 20,
+      "mean_score": 25.118792335884276,
+      "mean_difference_from_ar": -0.19535754700627006
+     },
+     "fixed4": {
+      "n": 20,
+      "mean_score": 25.293611456529568,
+      "mean_difference_from_ar": -0.02053842636098029
+     },
+     "fixed8": {
+      "n": 20,
+      "mean_score": 24.66350620890749,
+      "mean_difference_from_ar": -0.6506436739830599
+     },
+     "heuristic": {
+      "n": 20,
+      "mean_score": 25.013378301462126,
+      "mean_difference_from_ar": -0.3007715814284195
+     },
+     "cost_aware": {
+      "n": 20,
+      "mean_score": 24.66350620890749,
+      "mean_difference_from_ar": -0.6506436739830599
+     },
+     "no_cost": {
+      "n": 20,
+      "mean_score": 24.66350620890749,
+      "mean_difference_from_ar": -0.6506436739830599
+     },
+     "pooled": {
+      "n": 20,
+      "mean_score": 24.66350620890749,
+      "mean_difference_from_ar": -0.6506436739830599
+     }
+    },
+    "qasper": {
+     "ar": {
+      "n": 20,
+      "mean_score": 13.094625985302303,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed2": {
+      "n": 20,
+      "mean_score": 13.094625985302303,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed4": {
+      "n": 20,
+      "mean_score": 13.094625985302303,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed8": {
+      "n": 20,
+      "mean_score": 13.094625985302303,
+      "mean_difference_from_ar": 0.0
+     },
+     "heuristic": {
+      "n": 20,
+      "mean_score": 13.094625985302303,
+      "mean_difference_from_ar": 0.0
+     },
+     "cost_aware": {
+      "n": 20,
+      "mean_score": 13.102907558801267,
+      "mean_difference_from_ar": 0.00828157349896479
+     },
+     "no_cost": {
+      "n": 20,
+      "mean_score": 13.094625985302303,
+      "mean_difference_from_ar": 0.0
+     },
+     "pooled": {
+      "n": 20,
+      "mean_score": 13.094625985302303,
+      "mean_difference_from_ar": 0.0
+     }
+    },
+    "repobench-p": {
+     "ar": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed2": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed4": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed8": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     },
+     "heuristic": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     },
+     "cost_aware": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     },
+     "no_cost": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     },
+     "pooled": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     }
+    }
+   }
+  },
+  "deep_sweep": {
+   "created_utc": "2026-12-21T08:37:39.426592+00:00",
+   "n_unique_requests": 40,
+   "methods": [
+    "ar",
+    "fixed8",
+    "fixed16",
+    "fixed32",
+    "cost_aware"
+   ],
+   "versions": {
+    "transformers": "5.15.0",
+    "tokenizers": "0.22.2",
+    "rouge": "1.0.1",
+    "fuzzywuzzy": "0.18.0",
+    "python-Levenshtein": null,
+    "jieba": "0.42.1"
+   },
+   "expected_repeats": 3,
+   "archive_sha256": "d6c941c0ced7aa27c02a08a030ba5044e299c4626383d0f15963a69597c2fca0",
+   "metrics_sha256": "e22e2a2662e0f7e683137fa3541f64edb6a801e9138d16d2f3459a6ab9941323",
+   "tokenizer_config_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+   "reference_files_sha256": {
+    "lcc": "a35809a88d899f61c116690b12f9e96d443238852cedc1a9fe48d85bff6f7aa1",
+    "repobench-p": "919a4439e2a84ebb25bacc39ac3b3269a7641af6e02ae205ed78d8c53dfe3568"
+   },
+   "score_scale": "0-100; within-request repeat median, then task mean",
+   "comparison": "paired quality difference in score points relative to same-batch AR; no non-inferiority guarantee",
+   "source_model_type": "qwen2",
+   "by_task": {
+    "lcc": {
+     "ar": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed8": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed16": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed32": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     },
+     "cost_aware": {
+      "n": 20,
+      "mean_score": 76.4,
+      "mean_difference_from_ar": 0.0
+     }
+    },
+    "repobench-p": {
+     "ar": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed8": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed16": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed32": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     },
+     "cost_aware": {
+      "n": 20,
+      "mean_score": 28.05,
+      "mean_difference_from_ar": 0.0
+     }
+    }
+   }
+  },
+  "llama_layer3": {
+   "created_utc": "2026-12-21T08:37:44.666737+00:00",
+   "n_unique_requests": 40,
+   "methods": [
+    "ar",
+    "fixed4",
+    "fixed8",
+    "cost_aware"
+   ],
+   "versions": {
+    "transformers": "5.15.0",
+    "tokenizers": "0.22.2",
+    "rouge": "1.0.1",
+    "fuzzywuzzy": "0.18.0",
+    "python-Levenshtein": null,
+    "jieba": "0.42.1"
+   },
+   "expected_repeats": 3,
+   "archive_sha256": "9a6c68e15c339decf8a8c53b7fbf4ec5efeb7abd2db4725fef55a4fe850700b4",
+   "metrics_sha256": "e22e2a2662e0f7e683137fa3541f64edb6a801e9138d16d2f3459a6ab9941323",
+   "tokenizer_config_sha256": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424",
+   "reference_files_sha256": {
+    "lcc": "a35809a88d899f61c116690b12f9e96d443238852cedc1a9fe48d85bff6f7aa1",
+    "repobench-p": "919a4439e2a84ebb25bacc39ac3b3269a7641af6e02ae205ed78d8c53dfe3568"
+   },
+   "score_scale": "0-100; within-request repeat median, then task mean",
+   "comparison": "paired quality difference in score points relative to same-batch AR; no non-inferiority guarantee",
+   "source_model_type": "llama",
+   "by_task": {
+    "lcc": {
+     "ar": {
+      "n": 20,
+      "mean_score": 74.65,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed4": {
+      "n": 20,
+      "mean_score": 74.65,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed8": {
+      "n": 20,
+      "mean_score": 74.65,
+      "mean_difference_from_ar": 0.0
+     },
+     "cost_aware": {
+      "n": 20,
+      "mean_score": 74.65,
+      "mean_difference_from_ar": 0.0
+     }
+    },
+    "repobench-p": {
+     "ar": {
+      "n": 20,
+      "mean_score": 34.25,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed4": {
+      "n": 20,
+      "mean_score": 34.25,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed8": {
+      "n": 20,
+      "mean_score": 34.25,
+      "mean_difference_from_ar": 0.0
+     },
+     "cost_aware": {
+      "n": 20,
+      "mean_score": 34.25,
+      "mean_difference_from_ar": 0.0
+     }
+    }
+   }
+  },
+  "llama32_formal_01": {
+   "created_utc": "2026-12-22T02:34:59.405622+00:00",
+   "n_unique_requests": 40,
+   "methods": [
+    "ar",
+    "fixed8",
+    "fixed16",
+    "fixed32",
+    "cost_aware"
+   ],
+   "versions": {
+    "transformers": "5.15.0",
+    "tokenizers": "0.22.2",
+    "rouge": "1.0.1",
+    "fuzzywuzzy": "0.18.0",
+    "python-Levenshtein": null,
+    "jieba": "0.42.1"
+   },
+   "expected_repeats": 3,
+   "archive_sha256": "2cb4eba7240f73b15b6cfea8e4df638296dc1767d020f1bc00ab3bea2f67c548",
+   "metrics_sha256": "e22e2a2662e0f7e683137fa3541f64edb6a801e9138d16d2f3459a6ab9941323",
+   "tokenizer_config_sha256": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424",
+   "reference_files_sha256": {
+    "repobench-p": "919a4439e2a84ebb25bacc39ac3b3269a7641af6e02ae205ed78d8c53dfe3568",
+    "lcc": "a35809a88d899f61c116690b12f9e96d443238852cedc1a9fe48d85bff6f7aa1"
+   },
+   "score_scale": "0-100; within-request repeat median, then task mean",
+   "comparison": "paired quality difference in score points relative to same-batch AR; no non-inferiority guarantee",
+   "source_model_type": null,
+   "by_task": {
+    "lcc": {
+     "ar": {
+      "n": 20,
+      "mean_score": 74.65,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed8": {
+      "n": 20,
+      "mean_score": 74.65,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed16": {
+      "n": 20,
+      "mean_score": 74.65,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed32": {
+      "n": 20,
+      "mean_score": 74.65,
+      "mean_difference_from_ar": 0.0
+     },
+     "cost_aware": {
+      "n": 20,
+      "mean_score": 74.65,
+      "mean_difference_from_ar": 0.0
+     }
+    },
+    "repobench-p": {
+     "ar": {
+      "n": 20,
+      "mean_score": 34.25,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed8": {
+      "n": 20,
+      "mean_score": 34.25,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed16": {
+      "n": 20,
+      "mean_score": 34.25,
+      "mean_difference_from_ar": 0.0
+     },
+     "fixed32": {
+      "n": 20,
+      "mean_score": 34.25,
+      "mean_difference_from_ar": 0.0
+     },
+     "cost_aware": {
+      "n": 20,
+      "mean_score": 34.25,
+      "mean_difference_from_ar": 0.0
+     }
+    }
+   }
+  }
+ }
+}
